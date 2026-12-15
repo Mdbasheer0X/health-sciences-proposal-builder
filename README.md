@@ -1,6 +1,6 @@
 # Health Sciences Research Studio
 
-A static GitHub Pages MVP for generating health sciences presentation outlines and downloading a PowerPoint deck.
+A static GitHub Pages MVP for researching health sciences topics through public references and downloading a PowerPoint deck.
 
 ## Run locally
 
