@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Health Sciences Research Studio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">HS</div>
+        <div>
+          <p>Health Sciences</p>
+          <strong>Research Studio</strong>
+        </div>
+      </div>
+      <span class="status">Academic content workspace</span>
+    </header>
+
+    <section class="layout">
+      <aside class="panel controls">
+        <h1>Create a presentation</h1>
+        <p class="intro">Enter a topic and generate an organized slide outline for review.</p>
+
+        <label>
+          Course / department
+          <select id="department">
+            <option>Human Anatomy</option>
+            <option>Human Physiology</option>
+            <option>Biochemistry</option>
+            <option>Nursing Science</option>
+            <option>Radiography</option>
+            <option>Medical Laboratory Science</option>
+          </select>
+        </label>
+
+        <label>
+          Research topic
+          <input id="topic" placeholder="Example: Blood circulation">
+        </label>
+
+        <label>
+          Number of slides
+          <select id="slideCount">
+            <option value="6">6 slides</option>
+            <option value="8" selected>8 slides</option>
+            <option value="10">10 slides</option>
+          </select>
+        </label>
+
+        <label>
+          Audience level
+          <select id="audience">
+            <option>Undergraduate</option>
+            <option>Certificate</option>
+            <option>Postgraduate</option>
+          </select>
+        </label>
+
+        <button id="generate" class="primary" type="button">Generate research slides</button>
+        <button id="download" class="secondary" type="button" disabled>Download PowerPoint</button>
+
+        <p id="message" class="message" role="status"></p>
+      </aside>
+
+      <section class="workspace">
+        <div class="workspace-head">
+          <div>
+            <p class="eyebrow">SLIDE PREVIEW</p>
+            <h2 id="presentationTitle">Untitled presentation</h2>
+          </div>
+          <span id="slideNumber">0 slides</span>
+        </div>
+
+        <div id="preview" class="preview empty">
+          <div class="empty-mark">HS</div>
+          <h3>Your presentation will appear here</h3>
+          <p>Choose a course and enter a topic to begin.</p>
+        </div>
+
+        <div class="sources">
+          <div class="sources-head">
+            <strong>Reference and review status</strong>
+            <span id="reviewStatus">Not generated</span>
+          </div>
+          <p id="sourceText">Add approved course books or lecturer-approved sources before using clinical or laboratory content.</p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
